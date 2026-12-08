@@ -10,6 +10,9 @@ SWMG;GunsOfMarz;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimat
 
 ArcadiaRVInterior_B42_MP;ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcadia)
 
+SpawnSelector; = Spawn Selector [B42 Stable]
+
+Crossed; = Project Crossed
 
 
 
@@ -19,6 +22,9 @@ WorkshopItems=
 
 3773972040; = RV interior mod (arcadia)
 
+3772052709; = Spawn Selector [B42 Stable]
+
+3850167515; = Project Crossed
 
 
 
