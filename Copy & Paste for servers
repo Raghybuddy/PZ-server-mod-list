@@ -6,7 +6,7 @@ put these lines into their respective parts for your server file and it will aut
 
 Mods=
 
-SWMG;GunsOfMarz;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimated;CleanHotBar;SpnOpenCloth;SpnCloth;CyesPushDoors;DetailedDescriptionsForOccupationsAndTraits;traitsAsSkills;ModernZombieHealthBar;MPOptimizer;ETO_B;VanillaExpandedGasMasks;errorMagnifier;ChuckleberryFinnAlertSystem;SkillRecoveryJournal
+SWMG;GunsOfMarz;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimated;VanillaExpandedGasMasks;BB_CommonSense;CleanHotBar;SpnOpenCloth;SpnCloth;CyesPushDoors;DetailedDescriptionsForOccupationsAndTraits;traitsAsSkills;ModernZombieHealthBar;MPOptimizer;ETO_B;errorMagnifier;ChuckleberryFinnAlertSystem;SkillRecoveryJournal
 
 ArcadiaRVInterior_B42_MP;ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcadia)
 
@@ -18,7 +18,7 @@ Crossed; = Project Crossed
 
 WorkshopItems=
 
-3722064198;3722134990;3401134276;3783094058;3281755175;3461263912;2812326159;2684285534;3780683663;3387957272;3784847437;3712058499;3787481250;3119788162;3850374332;2896041179;3077900375;2503622437
+3722064198;3722134990;3401134276;3783094058;3281755175;3850374332;2875848298;3461263912;2812326159;2684285534;3780683663;3387957272;3784847437;3712058499;3787481250;3119788162;2896041179;3077900375;2503622437
 
 3773972040; = RV interior mod (arcadia)
 
