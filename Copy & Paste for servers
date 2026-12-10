@@ -12,7 +12,7 @@ ArcadiaRVInterior_B42_MP;ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcad
 
 SpawnSelector; = Spawn Selector [B42 Stable]
 
-Crossed; = Project Crossed
+ProjectALifeNPCs; = Project A-Life
 
 
 
@@ -24,7 +24,7 @@ WorkshopItems=
 
 3772052709; = Spawn Selector [B42 Stable]
 
-3850167515; = Project Crossed
+3803984183; = Project A-Life
 
 
 
