@@ -6,15 +6,15 @@ put these lines into their respective parts for your server file and it will aut
 
 Mods=
 
-ZombieBuddy;WoundExpansionZB;SWMG;GunsOfMarz;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimated;VanillaExpandedGasMasks;CleanHotBar;SpnOpenCloth;SpnCloth;CyesPushDoors;DetailedDescriptionsForOccupationsAndTraits;traitsAsSkills;ModernZombieHealthBar;MPOptimizer;ETO_B;errorMagnifier;ChuckleberryFinnAlertSystem;SkillRecoveryJournal
+/ZombieBuddy;/WoundExpansionZB;/SWMG;GunsOfMarz;/VanillaGearExpanded;/VanillaOutfitsExpanded;/VanillaVehiclesAnimated;/VanillaExpandedGasMasks;/CleanHotBar;/SpnOpenCloth;/SpnCloth;/CyesPushDoors;/DetailedDescriptionsForOccupationsAndTraits;/traitsAsSkills;/ModernZombieHealthBar;/MPOptimizer;/ETO_B;/errorMagnifier;/ChuckleberryFinnAlertSystem;/SkillRecoveryJournal
 
-ArcadiaRVInterior_B42_MP;ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcadia)
+/ArcadiaRVInterior_B42_MP;/ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcadia)
 
-SpawnSelector; = Spawn Selector [B42 Stable]
+/SpawnSelector; = Spawn Selector [B42 Stable]
 
-RealLimbs; = Project Real Limbs
+/RealLimbs; = Project Real Limbs
 
-Crossed; = Project Crossed
+/Crossed; = Project Crossed
 
 
 
