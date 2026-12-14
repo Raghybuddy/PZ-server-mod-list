@@ -6,7 +6,7 @@ put these lines into their respective parts for your server file and it will aut
 
 Mods=
 
-ZombieBuddy;WoundExpansionZB;SWMG;GunsOfMarz;Tempo_PerfKit;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimated;VanillaExpandedGasMasks;CleanHotBar;SpnOpenCloth;SpnCloth;CyesPushDoors;DetailedDescriptionsForOccupationsAndTraits;traitsAsSkills;ModernZombieHealthBar;errorMagnifier;ChuckleberryFinnAlertSystem;SkillRecoveryJournal
+ZombieBuddy;WoundExpansionZB;SWMG;GunsOfMarz;Tempo_PerfKit;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimated;VanillaExpandedGasMasks;CleanHotBar;SpnOpenCloth;SpnCloth;CyesPushDoors;DetailedDescriptionsForOccupationsAndTraits;traitsAsSkills;ModernZombieHealthBar;errorMagnifier;ChuckleberryFinnAlertSystem;SkillRecoveryJournal;HereGoesTheSun
 
 PzkVanillaPlusCarPack; = PZK VLC
 
@@ -22,7 +22,7 @@ RealLimbs; = Project Real Limbs
 
 WorkshopItems=
 
-3619862853;3819438691;3722064198;3722134990;3736629791;3401134276;3783094058;3281755175;3850374332;3461263912;2812326159;2684285534;3780683663;3387957272;3784847437;3712058499;2896041179;3077900375;2503622437
+3619862853;3819438691;3722064198;3722134990;3736629791;3401134276;3783094058;3281755175;3850374332;3461263912;2812326159;2684285534;3780683663;3387957272;3784847437;3712058499;2896041179;3077900375;2503622437;3618557184
 
 3217685049; = PZK VLC
 
