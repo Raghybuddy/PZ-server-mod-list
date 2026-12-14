@@ -8,13 +8,13 @@ Mods=
 
 ZombieBuddy;WoundExpansionZB;SWMG;GunsOfMarz;Tempo_PerfKit;VanillaGearExpanded;VanillaOutfitsExpanded;VanillaVehiclesAnimated;VanillaExpandedGasMasks;CleanHotBar;SpnOpenCloth;SpnCloth;CyesPushDoors;DetailedDescriptionsForOccupationsAndTraits;traitsAsSkills;ModernZombieHealthBar;errorMagnifier;ChuckleberryFinnAlertSystem;SkillRecoveryJournal
 
-/ArcadiaRVInterior_B42_MP;/ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcadia)
+PzkVanillaPlusCarPack; = PZK VLC
 
-/SpawnSelector; = Spawn Selector [B42 Stable]
+ArcadiaRVInterior_B42_MP;ArcadiaRVInterior_B42_Vanilla; = RV interior mod (arcadia)
 
-/RealLimbs; = Project Real Limbs
+SpawnSelector; = Spawn Selector [B42 Stable]
 
-/Crossed; = Project Crossed
+RealLimbs; = Project Real Limbs
 
 
 
@@ -24,13 +24,14 @@ WorkshopItems=
 
 3619862853;3819438691;3722064198;3722134990;3736629791;3401134276;3783094058;3281755175;3850374332;3461263912;2812326159;2684285534;3780683663;3387957272;3784847437;3712058499;2896041179;3077900375;2503622437
 
+3217685049; = PZK VLC
+
 3773972040; = RV interior mod (arcadia)
 
 3772052709; = Spawn Selector [B42 Stable]
 
 3827957976; = Project Real Limbs
 
-3850167515; = Project Crossed
 
 
 
